@@ -1,0 +1,1 @@
+Welcome to the Aukedora wiki! Which contains informative information about the game Aukedora.
