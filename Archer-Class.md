@@ -1,4 +1,4 @@
-The Air (Archer) class is one of the first 4 classes introduced to Aukedora, whose main role is ranged DPS.
+The Archer class is one of the first 4 classes introduced to Aukedora, whose main role is ranged DPS.
 
 ***
 **Abilities**
