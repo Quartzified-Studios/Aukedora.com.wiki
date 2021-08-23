@@ -1,8 +1,8 @@
 The **Norkus Golem** is an aggressive enemy found in ???
 
 ### Content
-* Stats
-* Combat
+* [Stats](https://github.com/Quartzified-Studios/Aukedora/wiki/Norkus-Golem#stats)  
+* Combat  
 * Drops
 * Tips
 
