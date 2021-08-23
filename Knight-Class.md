@@ -1,4 +1,4 @@
-The Earth (Knight) class is one of the first 4 classes introduced to Aukedora, whose main role is melee Support. 
+The Knight class is one of the first 4 classes introduced to Aukedora, whose main role is melee Support. 
 
 ***
 
