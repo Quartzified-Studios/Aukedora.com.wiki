@@ -1,4 +1,4 @@
-The Water (Shaman) class is one of the first classes introduced to Aukedora, whose main role is a ranged Support.
+The Shaman class is one of the first classes introduced to Aukedora, whose main role is a ranged Support.
 
 ***
 
