@@ -1,4 +1,4 @@
-The Fire (Mage) class is one of the first classes introduced to Aukedora, whose main role is a hybrid DPS.
+The Mage class is one of the first classes introduced to Aukedora, whose main role is a hybrid DPS.
 
 ***
 **Abilities**
