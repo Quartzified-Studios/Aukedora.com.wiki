@@ -24,4 +24,4 @@ Experience: 80
 | Name          | Chance (%) |
 |---------------|------------|
 | Undefined Ore | 10%        |
-| Lesser Lyn    | 2%         |
+| Lesser Lyn    | 3%         |
