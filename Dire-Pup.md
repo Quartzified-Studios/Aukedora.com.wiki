@@ -1,4 +1,4 @@
-The **Dire Cup** is an enemy found in ???
+The **Dire Pup** is an enemy found in ???
 
 ### Stats
 Level: 8
