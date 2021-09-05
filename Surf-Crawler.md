@@ -24,4 +24,4 @@ Experience: 5
 | Name          | Chance (%) |
 |---------------|------------|
 | Lesser Mana Potion | 5%        |
-| Scrappy Lyn    | 2%         |
+| Scrappy Lyn    | 1%         |
