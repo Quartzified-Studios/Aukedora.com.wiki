@@ -23,5 +23,5 @@ Experience: 25
 ### Drop
 | Name          | Chance (%) |
 |---------------|------------|
-| Undefined Hide | 10%        |
+| Undefined Hide | 8%        |
 | Scrappy Lyn    | 2%         |
