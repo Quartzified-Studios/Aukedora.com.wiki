@@ -1,4 +1,4 @@
-The Knight class is one of the first 4 classes introduced to Aukedora, whose main role is melee Support. 
+The Knight class is one of the first 4 classes introduced to Aukedora, whose main role is melee Support. The Knight is known to mainly wear either Plate or Mail type gear making them very defensive and great projectile blockers.
 
 ***
 
