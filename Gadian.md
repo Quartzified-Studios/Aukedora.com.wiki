@@ -1,3 +1,4 @@
-Gadian also known as Guardian is one of the playable factions in Aukedora.
+Gadian also known as Guardian is one of the three nations in Aukedora and also one of the two playable factions!
 
+# Nation
 The **"ガーディアン" (Guardian [Gadian])** nation is known to protect villages, cities and outposts from various creatures and beings that roam around the world. The Gadian are known to wear heavier equipment, to aid against more targeted attacks/waves of creatures coming for villages. They are very well skilled in the defensive arts of combat, usually always armed with gloves that are slightly plated, to easily reflect weaker attacks without problems. Gadian's are also known to deflect the idea of companionship with smaller creatures, but some do tend to create a bond with more bulky strong creatures to aid them in the protection of a village or to just simply not be alone.
